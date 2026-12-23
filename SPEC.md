@@ -35,3 +35,6 @@ transpiler is built to fit.
 
 **Done means:** The CLI tool checklist is walked, and `make ci` is green on the
 commit.
+A valid source writes the expected sketch. If a later run cannot parse
+the source, it reports an error and leaves the previous sketch byte for
+byte intact.
