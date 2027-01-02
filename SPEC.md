@@ -30,7 +30,7 @@ transpiler is built to fit.
 - **The number carries no semver, so the notes must.** A change to a flag, an
   exit code, or the meaning of a generated sketch is a break whatever the number
   does that release. Say so in the tag message and in the release notes, in those
-  words. This is the trade `baseline-reference` makes, and the cost is the same
+  words. This is the trade `baseline/reference` makes, and the cost is the same
   one: the version says nothing about the tool's own contract.
 
 **Done means:** The CLI tool checklist is walked, and `make ci` is green on the
